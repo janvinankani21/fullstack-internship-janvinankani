@@ -33,3 +33,17 @@ I am a BCA student at LJ College of Computer Applications, passionate about web 
 
 Code Sprint Labs
 
+
+## Learning Outcomes
+
+During this internship, I look forward to:
+
+- Developing real-world web applications.
+- Understanding frontend and backend integration.
+- Learning database management.
+- Improving coding practices.
+- Collaborating using Git and GitHub.
+
+## Internship Status
+
+Currently participating in the Full Stack Web Development Internship at Code Sprint Labs.
